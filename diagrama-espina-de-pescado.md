@@ -1,1 +1,1 @@
-<https://github.com/>
+este es el diagrama
