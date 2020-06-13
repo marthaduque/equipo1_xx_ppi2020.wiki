@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1-wywnPWqDOnvaM0hzRLFM8HkcP-RWJZH/view?usp=sharing)este es el diagrama
+![https://drive.google.com/file/d/1-wywnPWqDOnvaM0hzRLFM8HkcP-RWJZH/view?usp=sharing](https://drive.google.com/file/d/1-wywnPWqDOnvaM0hzRLFM8HkcP-RWJZH/view?usp=sharing)
