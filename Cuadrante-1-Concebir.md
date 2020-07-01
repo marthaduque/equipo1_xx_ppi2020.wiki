@@ -1,3 +1,9 @@
+## espina de pescado
+![](https://github.com/marthaduque/equipo1_xx_ppi2020/blob/master/ESPINA1DEJULIO.png)
+
+
+
+
 ##  TITULO
 Acá va el Titulo del proyecto
 ## DIAGRAMA ESPINA DE PESCADO
